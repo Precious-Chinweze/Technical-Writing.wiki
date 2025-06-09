@@ -16,9 +16,11 @@ Google Forms is a free, web-based tool developed by Google that allows users to 
 #### Steps:
 1. Open your browser, head to the website "google.com", and input your Gmail address and password.
 
-2. On the web homepage, on the top-right corner, click on the waffle icon known as the app launcher.
+2. On the web homepage, at the top-right corner, click on the waffle icon known as the app launcher.
 
 3. Then click on the drive, which takes you to the Google Drive homepage.
 
-4. On the top-left corner of this homepage is a plus sign icon
+4. Click on the plus sign icon on the top-left corner of this homepage and navigate to Google Forms.
+
+5. Click on the sub-menu of the Google Form on the right side to create a new Google Form, quiz, or choose a template.
 

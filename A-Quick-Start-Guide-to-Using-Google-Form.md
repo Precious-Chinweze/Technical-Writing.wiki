@@ -15,6 +15,7 @@ Google Forms is a free, web-based tool developed by Google that allows users to 
 
 #### Steps:
 1. Open your browser, head to the website "google.com", and input your Gmail address and password.
+<img src="https://github.com/Precious-Chinweze/Technical-Writing/blob/main/Screenshot%202025-06-09%20110957.png" width="400" height="300">
 
 2. On the web homepage, at the top-right corner, click on the waffle icon known as the app launcher.
 

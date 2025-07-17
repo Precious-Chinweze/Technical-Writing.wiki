@@ -3,8 +3,11 @@
 2. [Account Setup](#Account-Setup)
 3. [Getting Started](#Getting-Started)
 4. [Adding and Configuring Questions](#Adding-and-Configuring-Questions)
-5. [Customizing Form Apperance](#Customizing-Form-Apperance)
-6. [Configuring Response Setting](#Configuring-Response-Setting)
+5. [Customizing Form Appearance](#Customizing-Form-Appearance)
+6. [Configuring Response Settings](#Configuring-Response-Settings)
+7. [Creating Response Destination](#Creating-Response-Destination)
+8. [Sharing Your Form](#Sharing-Your-Form)
+
 
 ## What is Google Forms?
 Google Forms is a free, web-based tool developed by Google that allows users to create online forms, surveys, and quizzes with multiple question types, real-time response data collection, and analysis. This tool is part of the Google Workspace suite of applications and is accessible via desktop or mobile browsers without installation to anyone with a Google account. Users can effortlessly drag and drop questions, modify the form's appearance, and share it with others. Google Forms also works seamlessly with other Google services, such as Google Sheets for data processing.
@@ -31,11 +34,8 @@ Ensure your Google account has appropriate permissions if you're working within 
 <img src="https://github.com/Precious-Chinweze/Technical-Writing/blob/main/Screenshot%202025-06-09%20110957.png" width="400" height="300"> 
 
 2. On the web homepage, click on the search bar and input "forms.google.com".
-
 3. Click on the "+" (plus) icon or "Blank Form" to create a new form.
-
 4. Write a descriptive title in the "Untitled" field
-
 5. Include a brief description explaining the form's purpose in the "form description" field
 
 ## Adding and Configuring Questions
@@ -55,13 +55,12 @@ Ensure your Google account has appropriate permissions if you're working within 
 2. Click on the "dropdown arrow" icon beside responses to configure how responses are collected and protected
 3. Click on the "dropdown arrow" icon beside presentation to configure how the form and responses are presented
 
-##  Customizing Form Appearance
+## Customizing Form Appearance
 #### Prerequisites:
 1. Form created with basic content
 2. Access to customization tools (palette icon in toolbar)
 
 #### Steps to Customizing Form Appearance:
-
 #### 1. Theme and Design:
 - Click the "palette" icon in the toolbar
 - Browse through available themes
